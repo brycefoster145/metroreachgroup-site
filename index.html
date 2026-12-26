@@ -3,786 +3,251 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MetroReach Group — Exclusive inbound inquiries for trade contractors</title>
-<meta name="description" content="Search and paid media for established roofing, HVAC, tree service, and concrete contractors. Exclusive inbound calls and quote requests, nationwide.">
+<title>MetroReach Group — Lead Generation for Roofing, HVAC, Tree &amp; Concrete Contractors</title>
+<meta name="description" content="Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors. Exclusive homeowner inquiries, a fully email-only process, and a free market audit.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://metroreachgroup.com/">
-<meta property="og:title" content="MetroReach Group">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MetroReach Group — Lead Generation for Trade Contractors">
+<meta property="og:description" content="Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors. 100% email-only, no sales calls.">
 <meta property="og:url" content="https://metroreachgroup.com/">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#070e1c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root { --font-inter: "Inter"; --font-instrument: "Instrument Serif"; }
-
-
 :root {
-  --navy: #0b1220;
-  --ink: #0f172a;
-  --ink-2: #111827;
-  --slate: #475569;
-  --line: #e2e8f0;
-  --trades: #f4f6f9;
-  --audit: #eef2f6;
+  --navy-950: #070e1c;
+  --navy-900: #0b1730;
+  --navy-800: #112244;
+  --navy-700: #1a3160;
+  --ink: #0b1730;
+  --slate: #4a5872;
+  --muted: #9fb0cc;
+  --line: #d9e0ec;
+  --paper: #f3f5f9;
   --white: #ffffff;
-  --amber: #d97706;
-  --amber-2: #b45309;
-  --danger: #9f2d2d;
-  --radius: 4px;
-  --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+  --gold: #e8a33d;
+  --gold-2: #f2b95f;
+  --gold-ink: #8a5a0b;
+  --danger: #b3261e;
+  --ok: #1f7a4d;
+  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --radius: 10px;
+  --shadow: 0 24px 60px rgba(4, 10, 24, 0.35);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1.02rem; line-height: 1.65; }
+a { color: inherit; }
+svg { display: block; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.wrap { width: min(1180px, calc(100% - 2.5rem)); margin: 0 auto; }
+
+h1, h2, h3 { margin: 0; letter-spacing: -0.02em; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.04; }
+h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+
+.eyebrow { margin: 0 0 0.9rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-ink); display: flex; align-items: center; gap: 0.6rem; }
+.eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--gold); }
+.dark .eyebrow, .hero .eyebrow, .footer .eyebrow { color: var(--gold); }
+.section-lede { margin: 1rem 0 0; max-width: 42rem; color: var(--slate); font-size: 1.08rem; }
+.dark .section-lede { color: #c3cee0; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 50px; padding: 0.8rem 1.4rem; border: 1px solid transparent; border-radius: 6px; font: inherit; font-size: 0.98rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .15s, transform .15s, border-color .15s; }
+.btn:disabled { opacity: 0.75; cursor: progress; }
+.btn-primary { background: var(--gold); color: var(--navy-950); box-shadow: 0 8px 24px rgba(232, 163, 61, 0.28); }
+.btn-primary:hover { background: var(--gold-2); }
+.btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.4); }
+.btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,0.06); }
+.btn-secondary { background: transparent; color: var(--ink); border-color: #b9c3d6; }
+.btn-secondary:hover { border-color: var(--ink); }
+.btn-block { width: 100%; }
+
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 40; background: rgba(7, 14, 28, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(232,163,61,0.25); color: #fff; }
+.nav-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 72px; }
+.nav-brand { display: inline-flex; align-items: center; gap: 0.7rem; text-decoration: none; color: #fff; }
+.mark { width: 34px; height: 34px; border-radius: 7px; background: var(--gold); color: var(--navy-950); display: grid; place-items: center; font-family: var(--serif); font-size: 1.05rem; }
+.wordmark { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
+.nav-links { display: none; margin-left: auto; gap: 1.6rem; }
+.nav-links a { color: #d3dced; text-decoration: none; font-size: 0.94rem; font-weight: 500; }
+.nav-links a:hover { color: #fff; }
+.nav-cta { display: none; min-height: 42px; padding: 0.5rem 1rem; font-size: 0.92rem; }
+.nav-toggle { margin-left: auto; width: 46px; height: 46px; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px; background: transparent; display: grid; place-content: center; gap: 6px; cursor: pointer; }
+.nav-toggle span:not(.sr-only) { display: block; width: 20px; height: 2px; background: #fff; }
+.nav-drawer { display: grid; gap: 0.2rem; padding: 0.5rem 1.25rem 1.25rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.nav-drawer[hidden] { display: none; }
+.nav-drawer a:not(.btn) { color: #e4eaf5; text-decoration: none; padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.nav-drawer .btn { margin-top: 0.9rem; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; color: #fff; background:
+  radial-gradient(900px 500px at 85% 10%, rgba(232,163,61,0.16), transparent 60%),
+  radial-gradient(700px 500px at 0% 100%, rgba(40, 90, 180, 0.28), transparent 60%),
+  linear-gradient(160deg, var(--navy-900) 0%, var(--navy-950) 70%);
+}
+.hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, #000, transparent 90%); -webkit-mask-image: linear-gradient(to bottom, #000, transparent 90%); pointer-events: none; }
+.hero-grid { position: relative; display: grid; gap: 2.5rem; padding: 3.5rem 0 3.75rem; }
+.hero h1 { color: #fff; max-width: 15ch; }
+.hero h1 em { font-style: italic; color: var(--gold); }
+.lede { margin: 1.25rem 0 0; max-width: 35rem; font-size: 1.15rem; color: #c9d4e6; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.9rem; }
+.hero-points { list-style: none; margin: 2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; color: #dbe3f0; font-size: 0.94rem; font-weight: 500; }
+.hero-points li { display: flex; align-items: center; gap: 0.5rem; }
+.hero-points li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+
+.system-card { background: rgba(17, 34, 68, 0.72); border: 1px solid rgba(255,255,255,0.12); border-top: 3px solid var(--gold); border-radius: var(--radius); padding: 1.6rem 1.5rem; box-shadow: var(--shadow); }
+.card-kicker { margin: 0 0 1rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.system-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.15rem; }
+.system-card li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.8rem; }
+.system-card li + li { padding-top: 1.15rem; border-top: 1px solid rgba(255,255,255,0.09); }
+.system-card li span { font-family: var(--serif); font-size: 1.5rem; color: var(--gold); line-height: 1; }
+.system-card strong { display: block; color: #fff; font-size: 1.02rem; }
+.system-card p { margin: 0.2rem 0 0; color: #b9c6db; font-size: 0.95rem; }
+
+/* Trade strip */
+.strip { background: var(--navy-800); border-top: 1px solid rgba(255,255,255,0.06); color: #fff; }
+.strip-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 2rem; padding: 1.1rem 0; }
+.strip-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-weight: 600; }
+.strip li { display: flex; align-items: center; gap: 0.55rem; }
+.strip li::before { content: ""; width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); }
+
+/* Sections */
+.section { padding: 5rem 0; }
+.section-head { max-width: 46rem; margin-bottom: 2.5rem; }
+
+.trade-grid { display: grid; gap: 1.1rem; }
+.trade-card { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem 1.5rem 1.5rem; box-shadow: 0 10px 30px rgba(11, 23, 48, 0.06); overflow: hidden; }
+.trade-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--navy-900); }
+.trade-card:hover::before { background: var(--gold); }
+.trade-num { font-family: var(--serif); font-size: 1.1rem; color: var(--gold-ink); }
+.trade-card h3 { margin-top: 0.2rem; font-size: 1.3rem; }
+.trade-card ul { margin: 0.9rem 0 0; padding: 0; list-style: none; color: var(--slate); }
+.trade-card li { padding: 0.45rem 0; border-top: 1px solid #edf0f6; }
+.trade-card li:first-child { border-top: 0; }
+
+.dark { background: linear-gradient(180deg, var(--navy-950), var(--navy-900)); color: #fff; }
+.dark h2, .dark h3 { color: #fff; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; counter-reset: s; }
+.steps li { background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 1.6rem 1.5rem; }
+.steps li span { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold); color: var(--navy-950); font-weight: 800; margin-bottom: 1rem; }
+.steps p { margin: 0.6rem 0 0; color: #bcc8db; }
+
+/* Async band */
+.async { background: var(--navy-800); color: #fff; }
+.async-grid { display: grid; gap: 2.2rem; }
+.async h2 { color: #fff; }
+.async-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+.async-list li { display: grid; grid-template-columns: 28px 1fr; gap: 0.8rem; padding: 1rem 1.1rem; background: rgba(7,14,28,0.45); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: #d6dfed; }
+.async-list strong { color: #fff; display: block; }
+.check { width: 26px; height: 26px; border-radius: 50%; background: rgba(232,163,61,0.18); color: var(--gold); display: grid; place-items: center; font-weight: 800; font-size: 0.85rem; margin-top: 0.15rem; }
+
+/* Terms */
+.terms-summary { background: var(--navy-900); color: #fff; border-radius: var(--radius); padding: 1.8rem 1.6rem; border-left: 4px solid var(--gold); margin-bottom: 1.1rem; }
+.terms-summary h3 { color: #fff; font-family: var(--serif); font-weight: 400; font-size: 1.7rem; }
+.terms-summary p:last-child { margin: 0.6rem 0 0; color: #c3cee0; }
+.term-grid { display: grid; gap: 1.1rem; }
+.term-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+.term-card p { margin: 0.5rem 0 0; color: var(--slate); }
+
+/* Audit / form */
+.section-audit { background: linear-gradient(180deg, #e9edf4, #dfe5ef); }
+.audit-grid { display: grid; gap: 2.2rem; align-items: start; }
+.audit-contact { margin-top: 1.8rem; padding: 1.1rem 1.2rem; background: var(--navy-900); color: #fff; border-radius: 8px; }
+.audit-contact p { margin: 0 0 0.2rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+.audit-contact a { color: #fff; font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 3px; word-break: break-all; }
+
+.form-card { background: #fff; border-radius: 12px; box-shadow: 0 30px 70px rgba(11, 23, 48, 0.18); overflow: hidden; border: 1px solid #d3dbe8; }
+.form-card-head { margin: 0; padding: 1.1rem 1.5rem; background: var(--navy-900); color: #fff; font-weight: 700; border-bottom: 3px solid var(--gold); }
+.form-body { padding: 1.5rem; }
+.form-grid { display: grid; gap: 1rem; }
+.field label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 0.35rem; }
+.field label .opt { color: var(--slate); font-weight: 500; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 0.7rem 0.85rem; border: 1px solid #c4cede; border-radius: 6px; font: inherit; font-size: 1rem; color: var(--ink); background: #fbfcfe; }
+.field textarea { resize: vertical; min-height: 110px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--navy-700); box-shadow: 0 0 0 3px rgba(26, 49, 96, 0.18); }
+.field [aria-invalid="true"] { border-color: var(--danger); background: #fff8f7; }
+.field-error { margin: 0.35rem 0 0; color: var(--danger); font-size: 0.86rem; font-weight: 500; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { margin: 1rem 0 0; padding: 0.9rem 1rem; border-radius: 6px; font-size: 0.95rem; }
+.form-status.error { background: #fdf0ef; border: 1px solid #f0c2be; color: #7a1d17; }
+.form-status .copy-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.6rem; }
+.form-status code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #fff; border: 1px solid #e3b9b5; padding: 0.3rem 0.5rem; border-radius: 4px; user-select: all; -webkit-user-select: all; }
+.copy-btn { min-height: 36px; padding: 0.3rem 0.75rem; font-size: 0.85rem; border-radius: 5px; border: 1px solid #b9c3d6; background: #fff; cursor: pointer; font-weight: 600; color: var(--ink); }
+.form-note { margin: 0.9rem 0 0; color: var(--slate); font-size: 0.86rem; }
+.form-aside { padding: 1rem 1.5rem; border-top: 1px solid #e6ebf3; background: #f7f9fc; font-size: 0.92rem; color: var(--slate); }
+.form-aside a { color: var(--ink); font-weight: 600; }
+.spinner { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(7,14,28,0.3); border-top-color: var(--navy-950); animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.form-success { padding: 2rem 1.5rem; text-align: left; }
+.form-success[hidden], [hidden] { display: none !important; }
+.success-icon { width: 56px; height: 56px; border-radius: 50%; background: #e5f4ec; color: var(--ok); display: grid; place-items: center; margin-bottom: 1rem; }
+.form-success h3 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; line-height: 1.1; }
+.form-success p { color: var(--slate); }
+.form-success .summary { margin: 1.1rem 0; padding: 0.9rem 1rem; background: #f4f6fa; border-radius: 6px; font-size: 0.93rem; color: var(--ink); }
+.form-success .summary div { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.form-success .summary dt, .form-success .summary span.k { color: var(--slate); min-width: 7.5rem; }
+
+/* Footer */
+.footer { background: var(--navy-950); color: #b9c6db; padding: 3.2rem 0 1.5rem; border-top: 3px solid var(--gold); }
+.footer-grid { display: grid; gap: 1.8rem; }
+.footer-brand { margin: 0 0 0.4rem; color: #fff; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85rem; }
+.footer p { margin: 0.2rem 0; }
+.footer-label { margin: 0 0 0.4rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.footer a { color: #fff; }
+.footer-base { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.88rem; }
+
+@media (min-width: 640px) {
+  .trade-grid, .term-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+  .field-span { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .nav-links { display: flex; }
+  .nav-cta { display: inline-flex; }
+  .nav-toggle, .nav-drawer { display: none !important; }
+  .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 3.5rem; padding: 6rem 0 6.5rem; }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .async-grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 3.5rem; }
+  .audit-grid { grid-template-columns: 0.9fr 1.1fr; gap: 3.5rem; }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+  .trade-grid { grid-template-columns: repeat(4, 1fr); }
+  .term-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 480px) {
+  .wrap { width: calc(100% - 2rem); }
+  .section { padding: 3.6rem 0; }
+  .hero-grid { padding: 2.6rem 0 3rem; }
+  .hero-actions .btn { width: 100%; }
+  .form-body { padding: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .spinner { animation-duration: 2s; }
 }
-
-@theme inline {
-  --font-sans: var(--font-inter);
-  --font-serif: var(--font-instrument);
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--trades);
-  color: var(--ink);
-  font-family: var(--font-inter), "Segoe UI", sans-serif;
-  font-size: 1.02rem;
-  line-height: 1.65;
-}
-
-a {
-  color: inherit;
-}
-
-img,
-svg {
-  display: block;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-.wrap {
-  width: min(1180px, calc(100% - 2.5rem));
-  margin: 0 auto;
-}
-
-.eyebrow,
-.card-kicker,
-.footer-label {
-  margin: 0 0 0.85rem;
-  color: #1c3d36;
-  font-size: 0.74rem;
-  font-weight: 650;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-h1,
-h2,
-h3 {
-  margin: 0;
-  color: var(--ink);
-  letter-spacing: -0.03em;
-}
-
-h1,
-h2 {
-  font-family: var(--font-instrument), Georgia, serif;
-  font-weight: 400;
-  line-height: 1.05;
-}
-
-h1 {
-  font-size: clamp(2.45rem, 5.2vw, 4.2rem);
-  max-width: 14ch;
-}
-
-h2 {
-  font-size: clamp(2rem, 3.6vw, 3.15rem);
-  max-width: 18ch;
-}
-
-h3 {
-  font-size: 1.15rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-}
-
-.lede,
-.section-lede {
-  color: var(--slate);
-}
-
-.lede {
-  margin: 1.15rem 0 0;
-  max-width: 34rem;
-  font-size: 1.12rem;
-}
-
-.section-lede {
-  margin: 1rem 0 0;
-  max-width: 40rem;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding: 0.75rem 1.25rem;
-  border: 1px solid transparent;
-  border-radius: var(--radius);
-  font: inherit;
-  font-size: 0.98rem;
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.btn:disabled {
-  opacity: 0.7;
-  cursor: wait;
-}
-
-.btn-primary {
-  background: var(--amber);
-  color: var(--navy);
-}
-
-.btn-primary:hover {
-  background: #f59e0b;
-}
-
-.btn-secondary,
-.btn-quiet {
-  background: transparent;
-  border-color: currentColor;
-  color: var(--ink);
-}
-
-.btn-quiet {
-  color: white;
-  border-color: rgba(255, 255, 255, 0.45);
-}
-
-.btn-block {
-  width: 100%;
-}
-
-.nav {
-  position: sticky;
-  top: 0;
-  z-index: 30;
-  background: var(--navy);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  color: white;
-}
-
-.nav-inner {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  min-height: 72px;
-}
-
-.nav-brand {
-  text-decoration: none;
-  color: white;
-}
-
-.wordmark {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.nav-links {
-  display: none;
-  margin-left: auto;
-  gap: 1.4rem;
-}
-
-.nav-links a {
-  color: #d6deea;
-  text-decoration: none;
-  font-size: 0.94rem;
-}
-
-.nav-links a:hover {
-  color: white;
-}
-
-.nav-cta {
-  display: none;
-}
-
-.nav-toggle {
-  margin-left: auto;
-  width: 44px;
-  height: 44px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: var(--radius);
-  background: transparent;
-  display: grid;
-  place-content: center;
-  gap: 6px;
-}
-
-.nav-toggle span {
-  display: block;
-  width: 18px;
-  height: 1.5px;
-  background: white;
-}
-
-.nav-drawer {
-  display: grid;
-  gap: 0.15rem;
-  padding: 0.4rem 1.25rem 1.1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  background: var(--navy);
-}
-
-.nav-drawer a {
-  color: white;
-  text-decoration: none;
-  padding: 0.75rem 0;
-}
-
-.nav-drawer .btn-primary {
-  color: var(--navy);
-  margin-top: 0.4rem;
-}
-
-.hero {
-  background: var(--navy);
-  color: white;
-  padding: 4.2rem 0 4.6rem;
-}
-
-.hero h1,
-.hero .lede {
-  color: white;
-}
-
-.hero .lede {
-  color: #d6deea;
-}
-
-.hero-grid,
-.audit-grid,
-.trade-grid,
-.term-grid,
-.steps,
-.footer-grid {
-  display: grid;
-  gap: 1.5rem;
-}
-
-.hero-actions {
-  margin-top: 1.7rem;
-}
-
-.hero .btn-primary {
-  min-height: 54px;
-  padding: 0.85rem 1.45rem;
-  font-size: 1.05rem;
-}
-
-.system-card {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: var(--radius);
-  padding: 1.4rem 1.35rem 0.4rem;
-}
-
-.system-card .card-kicker {
-  color: #fbbf24;
-}
-
-.system-card ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.system-card li {
-  display: grid;
-  grid-template-columns: 2.4rem 1fr;
-  gap: 0.8rem;
-  padding: 1.05rem 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-.system-card span {
-  color: #fbbf24;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-}
-
-.system-card strong {
-  display: block;
-  color: white;
-  font-size: 1rem;
-}
-
-.system-card p {
-  margin: 0.3rem 0 0;
-  color: #c5d0de;
-}
-
-.section {
-  padding: 4.75rem 0;
-  scroll-margin-top: 84px;
-}
-
-.section-trades {
-  background: var(--trades);
-}
-
-.section-dark {
-  background: var(--navy);
-  color: white;
-}
-
-.section-dark h2,
-.section-dark h3 {
-  color: white;
-}
-
-.section-dark .eyebrow {
-  color: #fbbf24;
-}
-
-.section-dark .section-lede,
-.section-dark .steps p {
-  color: #d6deea;
-}
-
-.section-terms {
-  background: var(--white);
-}
-
-.section-audit {
-  background: var(--audit);
-}
-
-.section-head {
-  margin-bottom: 2.2rem;
-}
-
-.trade-card,
-.term-card,
-.form-card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-
-.trade-card {
-  padding: 1.35rem 1.3rem 1.45rem;
-  border-top: 4px solid var(--navy);
-  box-shadow: var(--shadow);
-}
-
-.trade-card ul {
-  margin: 1rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.trade-card li,
-.term-card p,
-.footer p {
-  margin: 0.3rem 0 0;
-  color: var(--slate);
-}
-
-.trade-card li {
-  padding: 0.55rem 0;
-  border-top: 1px solid var(--line);
-}
-
-.steps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.steps li {
-  padding: 0.2rem 0 0;
-}
-
-.steps span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 2.6rem;
-  min-height: 2.6rem;
-  margin-bottom: 1rem;
-  border-radius: var(--radius);
-  background: var(--amber);
-  color: var(--navy);
-  font-size: 0.92rem;
-  font-weight: 750;
-  letter-spacing: 0.04em;
-}
-
-.steps h3,
-.term-card h3,
-.trade-card h3 {
-  margin-bottom: 0.55rem;
-}
-
-.terms-summary {
-  margin-bottom: 1.25rem;
-  padding: 1.5rem 1.45rem;
-  background: var(--navy);
-  color: white;
-  border-radius: var(--radius);
-}
-
-.terms-summary .card-kicker {
-  color: #fbbf24;
-}
-
-.terms-summary h3 {
-  color: white;
-  font-family: var(--font-instrument), Georgia, serif;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  font-weight: 400;
-}
-
-.terms-summary p:last-child {
-  margin: 0.7rem 0 0;
-  max-width: 42rem;
-  color: #d6deea;
-}
-
-.term-card {
-  padding: 1.35rem 1.3rem 1.45rem;
-}
-
-.audit-contact {
-  display: grid;
-  gap: 0.25rem;
-  margin-top: 1.8rem;
-  padding-top: 1.3rem;
-  border-top: 1px solid #d5dde6;
-}
-
-.audit-contact p {
-  margin: 0 0 0.35rem;
-  color: var(--slate);
-  font-size: 0.82rem;
-  font-weight: 650;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.audit-contact a,
-.form-aside a,
-.form-direct a {
-  color: var(--ink);
-  font-weight: 650;
-  text-decoration: none;
-}
-
-.audit-contact a:hover,
-.form-aside a:hover,
-.form-direct a:hover,
-.footer a:hover {
-  text-decoration: underline;
-}
-
-.form-card {
-  padding: 0 0 1.4rem;
-  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.1);
-  overflow: hidden;
-}
-
-.form-card-head {
-  margin: 0 0 1.25rem;
-  padding: 0.95rem 1.4rem;
-  background: var(--navy);
-  color: white;
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.form-card form,
-.form-success,
-.form-aside {
-  margin-left: 1.4rem;
-  margin-right: 1.4rem;
-}
-
-.form-grid {
-  display: grid;
-  gap: 0.95rem;
-  align-items: start;
-}
-
-.field {
-  display: grid;
-  gap: 0.35rem;
-  align-content: start;
-}
-
-.field label {
-  font-size: 0.88rem;
-  font-weight: 650;
-}
-
-.field input,
-.field textarea {
-  width: 100%;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 0.75rem 0.8rem;
-  font: inherit;
-  background: #f8fafc;
-  color: var(--ink);
-}
-
-.field input:focus,
-.field textarea:focus {
-  outline: 2px solid var(--ink);
-  outline-offset: 1px;
-  background: white;
-}
-
-.field-error,
-.form-banner {
-  margin: 0;
-  color: var(--danger);
-  font-size: 0.88rem;
-}
-
-.form-banner {
-  margin: 0.9rem 0;
-}
-
-.form-note,
-.form-aside,
-.form-success p {
-  color: var(--slate);
-}
-
-.form-note {
-  margin: 0.85rem 0 0;
-  font-size: 0.88rem;
-}
-
-.form-aside,
-.form-direct {
-  display: grid;
-  gap: 0.3rem;
-  margin-top: 1.1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-}
-
-.form-success h3 {
-  margin-bottom: 0.7rem;
-  font-family: var(--font-instrument), Georgia, serif;
-  font-size: 1.7rem;
-  font-weight: 400;
-  letter-spacing: -0.03em;
-}
-
-.form-success .btn {
-  margin-top: 1rem;
-}
-
-.hp {
-  position: absolute;
-  left: -9999px;
-  height: 0;
-  overflow: hidden;
-}
-
-.footer {
-  background: var(--navy);
-  color: #e2e8f0;
-  padding: 3.2rem 0 2rem;
-}
-
-.footer-brand {
-  margin: 0 0 0.85rem;
-  color: white;
-  font-size: 0.74rem;
-  font-weight: 650;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.footer-label {
-  color: #94a3b8;
-}
-
-.footer p {
-  color: #cbd5e1;
-}
-
-.footer-brand,
-.footer-label {
-  margin-top: 0;
-}
-
-.footer a {
-  color: white;
-  font-weight: 650;
-  text-decoration: none;
-}
-
-.footer-base {
-  margin-top: 2.2rem;
-  padding-top: 1.1rem;
-  border-top: 1px solid rgba(226, 232, 240, 0.16);
-}
-
-.footer-base p {
-  margin: 0;
-  color: #94a3b8;
-  font-size: 0.9rem;
-}
-
-#top,
-#audit {
-  scroll-margin-top: 84px;
-}
-
-@media (min-width: 760px) {
-  .nav-links,
-  .nav-cta {
-    display: flex;
-  }
-
-  .nav-toggle,
-  .nav-drawer {
-    display: none;
-  }
-
-  .hero-grid,
-  .audit-grid {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    align-items: center;
-  }
-
-  .hero-copy,
-  .audit-copy {
-    grid-column: span 7;
-  }
-
-  .system-card,
-  .audit-grid .form-card {
-    grid-column: span 5;
-  }
-
-  .audit-grid {
-    align-items: start;
-  }
-
-  .trade-grid,
-  .form-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .term-grid,
-  .steps {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .footer-grid {
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 2rem;
-  }
-
-  .field-span {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (min-width: 1040px) {
-  .trade-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .hero {
-    padding: 5.2rem 0 5.6rem;
-  }
-}
-
-@media (max-width: 759px) {
-  .wrap {
-    width: min(1180px, calc(100% - 1.5rem));
-  }
-
-  h1,
-  h2 {
-    max-width: none;
-  }
-
-  .hero {
-    min-height: calc(100svh - 72px);
-    display: flex;
-    align-items: center;
-    padding: 2.4rem 0 3rem;
-  }
-
-  .system-card {
-    display: none;
-  }
-
-  .hero .btn-primary {
-    width: 100%;
-  }
-
-  .section {
-    padding: 3.2rem 0;
-  }
-}
-
-
-.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: var(--danger); }
-.mailto-fallback { margin-top: 0.9rem; font-size: 0.92rem; }
-.mailto-fallback a { font-weight: 650; }
-
-[hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="nav-brand" href="#top"><span class="wordmark">METROREACH GROUP</span><span class="sr-only">MetroReach Group</span></a>
+    <a class="nav-brand" href="#top"><span class="mark" aria-hidden="true">MR</span><span class="wordmark">MetroReach Group</span></a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#industries">Industries</a>
       <a href="#how-it-works">How It Works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#audit">Request Audit</a>
+      <a href="#email-only">Email-Only</a>
+      <a href="#pricing">Terms</a>
+      <a href="#audit">Free Audit</a>
     </nav>
-    <a class="btn btn-quiet nav-cta" href="#audit">Request Free Audit</a>
+    <a class="btn btn-primary nav-cta" href="#audit">Request Free Audit</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" id="navToggle">
       <span class="sr-only" id="navToggleLabel">Open menu</span><span></span><span></span>
     </button>
@@ -790,131 +255,174 @@ h3 {
   <div class="nav-drawer" id="mobile-nav" hidden>
     <a href="#industries">Industries</a>
     <a href="#how-it-works">How It Works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#audit">Request Audit</a>
+    <a href="#email-only">Email-Only</a>
+    <a href="#pricing">Terms</a>
     <a class="btn btn-primary" href="#audit">Request Free Audit</a>
   </div>
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Exclusive inbound job inquiries for roofing, HVAC, tree service, and concrete.</h1>
-        <p class="lede">Search and paid media that send exclusive calls and quote requests to your company.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#audit">Request Free Audit</a></div>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Nationwide lead generation for trade contractors</p>
+      <h1>Exclusive homeowner inquiries for <em>roofing, HVAC, tree,</em> and concrete contractors.</h1>
+      <p class="lede">MetroReach Group builds search and paid media campaigns, with a dedicated landing page for your trade, that send exclusive job inquiries to your company. Everything with us happens by email, on your schedule.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#audit">Request Your Free Market Audit</a>
+        <a class="btn btn-ghost" href="#how-it-works">See How It Works</a>
       </div>
-      <aside class="system-card" aria-label="The three-part acquisition system">
-        <p class="card-kicker">Acquisition system</p>
-        <ol>
-          <li><span>01</span><div><strong>Search &amp; Paid Media</strong><p>Campaigns aimed at homeowners already looking for the job.</p></div></li>
-          <li><span>02</span><div><strong>Dedicated Trade Landing Page</strong><p>A page built for your trade, your market, and the work you want.</p></div></li>
-          <li><span>03</span><div><strong>Direct Call &amp; Quote Routing</strong><p>Calls and quote requests go to your company, not a shared lead pool.</p></div></li>
-        </ol>
-      </aside>
+      <ul class="hero-points">
+        <li>100% email-only, no sales calls</li>
+        <li>Exclusive, never resold</li>
+        <li>You own your ad accounts</li>
+      </ul>
     </div>
-  </section>
-
-  <section class="section section-trades" id="industries">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Who we serve</p>
-        <h2>Four trades. High-ticket jobs that close on a call or an on-site quote.</h2>
-        <p class="section-lede">We work with established contractors in these trades. The campaigns are built around the jobs that justify a serious acquisition budget.</p>
-      </div>
-      <div class="trade-grid">
-        <article class="trade-card"><h3>Roofing</h3><ul><li>Full roof replacements</li><li>Storm and hail restoration</li><li>Metal and tile reroofs</li></ul></article>
-        <article class="trade-card"><h3>HVAC</h3><ul><li>Complete system replacements</li><li>Heat pump installations</li><li>Ducted and ductless upgrades</li></ul></article>
-        <article class="trade-card"><h3>Tree Service</h3><ul><li>Large and hazardous removals</li><li>Crane-assisted removals</li><li>Storm damage clearing</li></ul></article>
-        <article class="trade-card"><h3>Concrete &amp; Pavers</h3><ul><li>Driveway replacement</li><li>Patio and pool-deck pours</li><li>Paver driveway and patio installs</li></ul></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-dark" id="how-it-works">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">The system</p>
-        <h2>Three steps from a written audit to exclusive inbound work.</h2>
-        <p class="section-lede">The process is fully async. You receive the audit by email, approve the build in writing, and keep ownership of the ad accounts.</p>
-      </div>
-      <ol class="steps">
-        <li><span>01</span><h3>Market Audit</h3><p>We review your trade, service area, and the jobs you want more of, then email a custom market audit within 24 hours. No sales call is required.</p></li>
-        <li><span>02</span><h3>Campaign &amp; Landing Page Build</h3><p>Search and paid media, a dedicated landing page for your trade, and call and quote routing. You own the ad accounts and pay Google and Meta directly.</p></li>
-        <li><span>03</span><h3>Exclusive Inbound Calls &amp; Quotes</h3><p>Qualified homeowner inquiries come to your company. They are not resold to other contractors in your market.</p></li>
+    <aside class="system-card" aria-label="The three-part acquisition system">
+      <p class="card-kicker">The acquisition system</p>
+      <ol>
+        <li><span>01</span><div><strong>Search &amp; Paid Media</strong><p>Campaigns aimed at homeowners who are already looking for the job.</p></div></li>
+        <li><span>02</span><div><strong>Dedicated Trade Landing Page</strong><p>A page built for your trade, your market, and the work you want more of.</p></div></li>
+        <li><span>03</span><div><strong>Exclusive Inquiry Routing</strong><p>Homeowner inquiries go to your company, not into a shared lead pool.</p></div></li>
       </ol>
+    </aside>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-inner">
+    <span class="strip-label">Built for</span>
+    <ul><li>Roofing</li><li>HVAC</li><li>Tree Service</li><li>Concrete &amp; Pavers</li></ul>
+  </div>
+</div>
+
+<section class="section" id="industries">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Who we serve</p>
+      <h2>Four trades. High-ticket jobs won on a quote.</h2>
+      <p class="section-lede">We work with established contractors in these trades, and we build campaigns around the larger jobs that justify a serious acquisition budget.</p>
     </div>
-  </section>
+    <div class="trade-grid">
+      <article class="trade-card"><span class="trade-num">01</span><h3>Roofing</h3><ul><li>Full roof replacements</li><li>Storm and hail restoration</li><li>Metal and tile reroofs</li></ul></article>
+      <article class="trade-card"><span class="trade-num">02</span><h3>HVAC</h3><ul><li>Complete system replacements</li><li>Heat pump installations</li><li>Ducted and ductless upgrades</li></ul></article>
+      <article class="trade-card"><span class="trade-num">03</span><h3>Tree Service</h3><ul><li>Large and hazardous removals</li><li>Crane-assisted removals</li><li>Storm damage clearing</li></ul></article>
+      <article class="trade-card"><span class="trade-num">04</span><h3>Concrete &amp; Pavers</h3><ul><li>Driveway replacement</li><li>Patio and pool-deck pours</li><li>Paver driveway and patio installs</li></ul></article>
+    </div>
+  </div>
+</section>
 
-  <section class="section section-terms" id="pricing">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Engagement</p>
-        <h2>Clear terms. No long-term lock-in.</h2>
-        <p class="section-lede">Management and media stay separate, and the commercial terms are confirmed in writing before any campaign launches.</p>
-      </div>
-      <aside class="terms-summary">
-        <p class="card-kicker">Engagement summary</p>
-        <h3>Month-to-month. Fee and ad spend stay separate.</h3>
-        <p>You own the ad accounts and pay Google and Meta directly. Terms are confirmed in writing before a campaign launches.</p>
-      </aside>
-      <div class="term-grid">
-        <article class="term-card"><h3>Month-to-month</h3><p>Engagements run month to month. There is no long-term lock-in.</p></article>
-        <article class="term-card"><h3>Fee and spend, separated</h3><p>The management fee is billed separately from advertising spend. The two are never combined into one unclear number.</p></article>
-        <article class="term-card"><h3>Your accounts, your media</h3><p>You own the ad accounts and pay Google and Meta directly. Access stays with your company.</p></article>
+<section class="section dark" id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps, handled in writing from start to finish.</h2>
+      <p class="section-lede">You receive the audit by email, approve the build in writing, and keep ownership of your ad accounts.</p>
+    </div>
+    <ol class="steps">
+      <li><span>01</span><h3>Free Market Audit</h3><p>Send the form below or an email. We review your trade, service area, and the jobs you want more of, then email a custom market audit within 24 hours.</p></li>
+      <li><span>02</span><h3>Campaign &amp; Landing Page Build</h3><p>If the audit makes sense for you, we build the search and paid media campaigns, your trade landing page, and inquiry routing. Terms are confirmed in writing first.</p></li>
+      <li><span>03</span><h3>Exclusive Inbound Inquiries</h3><p>Homeowner inquiries come to your company. They are not resold to other contractors in your market.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section async" id="email-only">
+  <div class="wrap async-grid">
+    <div>
+      <p class="eyebrow">Built for busy contractors</p>
+      <h2>No sales calls. No phone tag. Just email.</h2>
+      <p class="section-lede">You're on roofs, in attics, and on job sites. You shouldn't have to block out time for a sales pitch. Our entire process is async and email-only, so you review everything when it suits you.</p>
+    </div>
+    <ul class="async-list">
+      <li><span class="check" aria-hidden="true">&#10003;</span><div><strong>Reply on your schedule</strong>Read the audit and our answers between jobs, at night, or on the weekend.</div></li>
+      <li><span class="check" aria-hidden="true">&#10003;</span><div><strong>Everything in writing</strong>Scope, pricing, and terms are confirmed by email, so there's a clear record of what was agreed.</div></li>
+      <li><span class="check" aria-hidden="true">&#10003;</span><div><strong>No pressure</strong>No scripted pitches and no follow-up calls. Ask questions by email and decide in your own time.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Engagement terms</p>
+      <h2>Clear terms. No long-term lock-in.</h2>
+      <p class="section-lede">Management and media stay separate, and the commercial terms are confirmed in writing before any campaign launches.</p>
+    </div>
+    <div class="terms-summary">
+      <p class="card-kicker">Engagement summary</p>
+      <h3>Month-to-month. Fee and ad spend stay separate.</h3>
+      <p>You own the ad accounts and pay Google and Meta directly. Terms are confirmed in writing before a campaign launches.</p>
+    </div>
+    <div class="term-grid">
+      <article class="term-card"><h3>Month-to-month</h3><p>Engagements run month to month. There is no long-term lock-in.</p></article>
+      <article class="term-card"><h3>Fee and spend, separated</h3><p>The management fee is billed separately from advertising spend. The two are never combined into one unclear number.</p></article>
+      <article class="term-card"><h3>Your accounts, your media</h3><p>You own the ad accounts and pay Google and Meta directly. Access stays with your company.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-audit" id="audit">
+  <div class="wrap audit-grid">
+    <div class="audit-copy">
+      <p class="eyebrow">Free market audit</p>
+      <h2>Tell us your trade and market. We'll email the audit.</h2>
+      <p class="section-lede">Share your company, service area, and the work you want more of. We review the market and send your audit by email within 24 hours. No sales call is required.</p>
+      <div class="audit-contact">
+        <p>Email us directly</p>
+        <a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a>
       </div>
     </div>
-  </section>
 
-  <section class="section section-audit" id="audit">
-    <div class="wrap audit-grid">
-      <div class="audit-copy">
-        <p class="eyebrow">Free market audit</p>
-        <h2>Tell us the trade and the market. We will email the audit.</h2>
-        <p class="section-lede">Share your company, service area, and the work you want more of. We review the market and send the audit by email within 24 hours. No sales call is required.</p>
-        <div class="audit-contact">
-          <p>Direct contact</p>
-          <a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a>
-        </div>
+    <div class="form-card">
+      <p class="form-card-head">Request your free market audit</p>
+
+      <div class="form-success" role="status" aria-live="polite" id="formSuccess" tabindex="-1" hidden>
+        <div class="success-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <p class="eyebrow">Request received</p>
+        <h3>Thanks<span id="successName"></span>. Your audit request is in.</h3>
+        <p>We'll review your market and email your custom market audit within 24 hours, to the address you entered.</p>
+        <div class="summary" id="successSummary"></div>
+        <button class="btn btn-secondary" type="button" id="sendAnother">Send another request</button>
       </div>
 
-      <div class="form-card">
-        <p class="form-card-head">Request your free market audit</p>
-        <div class="form-success" role="status" id="formSuccess" hidden>
-          <p class="eyebrow">Almost done</p>
-          <h3>Your email app should now be open with your request filled in. Press Send, and we will email your custom market audit within 24 hours.</h3>
-          <p>If your email app did not open, use the button below or email us directly at <a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a>.</p>
-          <p class="mailto-fallback"><a class="btn btn-primary" id="mailtoAgain" href="#">Open the email again</a></p>
-          <button class="btn btn-secondary" type="button" id="sendAnother">Send another request</button>
-        </div>
-        <form id="leadForm" novalidate>
+      <form id="leadForm" action="https://formsubmit.co/48180265ba97529be3d13bf60b3d8992" method="POST" novalidate>
+        <div class="form-body">
           <div class="form-grid">
-            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name"><p class="field-error" id="name-error" hidden></p></div>
-            <div class="field"><label for="company">Company</label><input id="company" name="company" autocomplete="organization"><p class="field-error" id="company-error" hidden></p></div>
-            <div class="field"><label for="trade">Trade / Service</label><input id="trade" name="trade" placeholder="Roofing or HVAC"><p class="field-error" id="trade-error" hidden></p></div>
-            <div class="field"><label for="cityZip">City / ZIP</label><input id="cityZip" name="cityZip" placeholder="Any U.S. market" autocomplete="postal-code"><p class="field-error" id="cityZip-error" hidden></p></div>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="field-error" id="email-error" hidden></p></div>
-            <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"><p class="field-error" id="phone-error" hidden></p></div>
-            <div class="field field-span"><label for="revenueGoal">Monthly Revenue / Goal</label><textarea id="revenueGoal" name="revenueGoal" rows="3" placeholder="Example: $80k/month, want more exclusive replacement inquiries"></textarea><p class="field-error" id="revenueGoal-error" hidden></p></div>
-            <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="100" required><p class="field-error" id="name-error" hidden></p></div>
+            <div class="field"><label for="company">Business name</label><input id="company" name="company" autocomplete="organization" maxlength="120" required><p class="field-error" id="company-error" hidden></p></div>
+            <div class="field"><label for="trade">Trade / vertical</label>
+              <select id="trade" name="trade" required>
+                <option value="">Select your trade</option>
+                <option>Roofing</option>
+                <option>HVAC</option>
+                <option>Tree Service</option>
+                <option>Concrete &amp; Pavers</option>
+                <option>Other</option>
+              </select>
+              <p class="field-error" id="trade-error" hidden></p></div>
+            <div class="field"><label for="serviceArea">Service area</label><input id="serviceArea" name="serviceArea" placeholder="City, state or ZIP" maxlength="120" required><p class="field-error" id="serviceArea-error" hidden></p></div>
+            <div class="field field-span"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" required><p class="field-error" id="email-error" hidden></p></div>
+            <div class="field field-span"><label for="details">Details <span class="opt">(optional)</span></label><textarea id="details" name="details" rows="3" maxlength="1500" placeholder="The jobs you want more of, your monthly revenue or goals, anything else we should know"></textarea><p class="field-error" id="details-error" hidden></p></div>
+            <div class="hp" aria-hidden="true"><label for="_honey">Leave this field empty</label><input id="_honey" name="_honey" tabindex="-1" autocomplete="off"></div>
           </div>
-          <button class="btn btn-primary btn-block" type="submit" style="margin-top:1.1rem">Request Your Free Market Audit</button>
-          <p class="form-note">Submitting opens your email app with these details filled in, addressed to us. We use these details to email your market audit. We do not sell your information.</p>
-        </form>
-        <div class="form-aside">
-          <p>Prefer to email us directly?</p>
-          <a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a>
+          <button class="btn btn-primary btn-block" type="submit" id="submitBtn" style="margin-top:1.2rem"><span id="submitLabel">Request Your Free Market Audit</span></button>
+          <div class="form-status error" id="formError" role="alert" hidden></div>
+          <p class="form-note">Your request is sent straight to our inbox. We use these details only to prepare and email your market audit. We do not sell your information.</p>
         </div>
-      </div>
+        <div class="form-aside">Prefer to email us directly? <a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a></div>
+      </form>
     </div>
-  </section>
+  </div>
+</section>
 </main>
 
 <footer class="footer">
   <div class="wrap footer-grid">
     <div>
       <p class="footer-brand">MetroReach Group LLC</p>
-      <p>Performance marketing for established roofing, HVAC, tree service, and concrete contractors.</p>
+      <p>Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors.</p>
+      <p>100% email-only. No sales calls.</p>
     </div>
     <div>
       <p class="footer-label">Office</p>
@@ -922,83 +430,180 @@ h3 {
       <p>Serving contractors nationwide</p>
     </div>
     <div>
-      <p class="footer-label">Contact</p>
+      <p class="footer-label">Contact (email only)</p>
       <p><a href="mailto:bryce@metroreachagency.com">bryce@metroreachagency.com</a></p>
     </div>
   </div>
-  <div class="wrap footer-base"><p>© 2026 MetroReach Group LLC</p></div>
+  <div class="wrap footer-base"><p>&copy; 2026 MetroReach Group LLC</p></div>
 </footer>
 
 <script>
 (function () {
+  "use strict";
   var TO = "bryce@metroreachagency.com";
-  var toggle = document.getElementById("navToggle");
-  var drawer = document.getElementById("mobile-nav");
-  var label = document.getElementById("navToggleLabel");
-  function setOpen(open) {
-    drawer.hidden = !open;
-    toggle.setAttribute("aria-expanded", String(open));
-    label.textContent = open ? "Close menu" : "Open menu";
-    document.body.classList.toggle("nav-open", open);
-  }
-  toggle.addEventListener("click", function () { setOpen(drawer.hidden); });
-  drawer.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
-
+  var ENDPOINT = "https://formsubmit.co/ajax/48180265ba97529be3d13bf60b3d8992";
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var fields = ["name", "company", "trade", "serviceArea", "email", "details"];
   var form = document.getElementById("leadForm");
   var success = document.getElementById("formSuccess");
-  var again = document.getElementById("mailtoAgain");
-  var fields = ["name", "company", "trade", "cityZip", "email", "phone", "revenueGoal"];
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var errorBox = document.getElementById("formError");
+  var btn = document.getElementById("submitBtn");
+  var label = document.getElementById("submitLabel");
+  var sending = false;
 
-  function val(id) { return (document.getElementById(id).value || "").trim(); }
+  // Mobile nav
+  var toggle = document.getElementById("navToggle");
+  var drawer = document.getElementById("mobile-nav");
+  var toggleLabel = document.getElementById("navToggleLabel");
+  function setMenu(open) {
+    drawer.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggleLabel.textContent = open ? "Close menu" : "Open menu";
+  }
+  toggle.addEventListener("click", function () { setMenu(drawer.hidden); });
+  drawer.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) { setMenu(false); toggle.focus(); } });
+
+  function el(id) { return document.getElementById(id); }
+  function val(id) { return (el(id).value || "").trim(); }
+
   function validate() {
     var e = {};
-    var name = val("name"), company = val("company"), trade = val("trade"), cityZip = val("cityZip"), email = val("email"), phone = val("phone"), goal = val("revenueGoal");
-    if (name.length < 2) e.name = "Enter your name."; else if (name.length > 80) e.name = "Name is too long.";
-    if (company.length < 2) e.company = "Enter your company name."; else if (company.length > 120) e.company = "Company name is too long.";
-    if (trade.length < 2) e.trade = "Enter your trade or service."; else if (trade.length > 80) e.trade = "Trade is too long.";
-    if (cityZip.length < 2) e.cityZip = "Enter your city or ZIP code."; else if (cityZip.length > 80) e.cityZip = "City or ZIP is too long.";
-    if (!EMAIL_RE.test(email) || email.length > 120) e.email = "Enter a valid email.";
-    if (phone !== "") { var d = phone.replace(/\D/g, ""); if (d.length < 10 || d.length > 15) e.phone = "Enter a valid phone number, or leave this blank."; }
-    if (goal.length < 2) e.revenueGoal = "Share your monthly revenue or goal."; else if (goal.length > 200) e.revenueGoal = "Keep this under 200 characters.";
+    if (val("name").length < 2) e.name = "Enter your name.";
+    if (val("company").length < 2) e.company = "Enter your business name.";
+    if (!val("trade")) e.trade = "Select your trade.";
+    if (val("serviceArea").length < 2) e.serviceArea = "Enter your service area (city, state or ZIP).";
+    if (!EMAIL_RE.test(val("email"))) e.email = "Enter a valid email address.";
     return e;
   }
   function showErrors(e) {
     fields.forEach(function (f) {
-      var input = document.getElementById(f), p = document.getElementById(f + "-error");
+      var input = el(f), p = el(f + "-error");
       if (e[f]) { p.textContent = e[f]; p.hidden = false; input.setAttribute("aria-invalid", "true"); }
       else { p.hidden = true; input.removeAttribute("aria-invalid"); }
     });
   }
-  function buildMailto() {
-    var subject = "Free Market Audit request: " + val("company");
-    var body = [
-      "Name: " + val("name"),
-      "Company: " + val("company"),
-      "Trade / Service: " + val("trade"),
-      "City / ZIP: " + val("cityZip"),
-      "Email: " + val("email"),
-      "Phone: " + (val("phone") || "(not provided)"),
-      "Monthly revenue / goal: " + val("revenueGoal"),
-      "",
-      "Sent from the metroreachgroup.com audit form."
-    ].join("\n");
-    return "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  fields.forEach(function (f) {
+    el(f).addEventListener("input", function () {
+      if (el(f).getAttribute("aria-invalid") === "true") {
+        var e = validate();
+        if (!e[f]) { el(f + "-error").hidden = true; el(f).removeAttribute("aria-invalid"); }
+      }
+    });
+    el(f).addEventListener("change", function () { el(f).dispatchEvent(new Event("input")); });
+  });
+
+  function setLoading(on) {
+    sending = on;
+    btn.disabled = on;
+    btn.setAttribute("aria-busy", String(on));
+    label.textContent = on ? "Sending your request…" : "Request Your Free Market Audit";
+    var sp = btn.querySelector(".spinner");
+    if (on && !sp) { sp = document.createElement("span"); sp.className = "spinner"; sp.setAttribute("aria-hidden", "true"); btn.insertBefore(sp, label); }
+    if (!on && sp) sp.remove();
   }
-  form.addEventListener("submit", function (ev) {
-    ev.preventDefault();
-    if (val("website") !== "") return; // honeypot
-    var e = validate();
-    showErrors(e);
-    if (Object.keys(e).length) { var first = fields.find(function (f) { return e[f]; }); document.getElementById(first).focus(); return; }
-    var href = buildMailto();
-    again.href = href;
+
+  function showError(message) {
+    errorBox.textContent = "";
+    var p = document.createElement("p");
+    p.style.margin = "0";
+    p.textContent = message + " Your details are still in the form, so you can try again, or email us directly:";
+    var row = document.createElement("div");
+    row.className = "copy-row";
+    var code = document.createElement("code");
+    code.textContent = TO;
+    var copy = document.createElement("button");
+    copy.type = "button";
+    copy.className = "copy-btn";
+    copy.textContent = "Copy email";
+    copy.addEventListener("click", function () {
+      var done = function () { copy.textContent = "Copied"; setTimeout(function () { copy.textContent = "Copy email"; }, 2000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(TO).then(done, function () { selectCode(code); });
+      } else { selectCode(code); }
+    });
+    var link = document.createElement("a");
+    link.href = "mailto:" + TO + "?subject=" + encodeURIComponent("Free Market Audit request: " + val("company"));
+    link.textContent = "Open email";
+    row.appendChild(code); row.appendChild(copy); row.appendChild(link);
+    errorBox.appendChild(p); errorBox.appendChild(row);
+    errorBox.hidden = false;
+  }
+  function selectCode(code) {
+    try { var r = document.createRange(); r.selectNodeContents(code); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); } catch (e) {}
+  }
+
+  function showSuccess() {
+    var first = val("name").split(/\s+/)[0];
+    el("successName").textContent = first ? ", " + first : "";
+    var sum = el("successSummary");
+    sum.textContent = "";
+    [["Business", val("company")], ["Trade", val("trade")], ["Service area", val("serviceArea")], ["Email", val("email")]].forEach(function (pair) {
+      var d = document.createElement("div");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = pair[0];
+      var v = document.createElement("span"); v.textContent = pair[1];
+      d.appendChild(k); d.appendChild(v); sum.appendChild(d);
+    });
     form.hidden = true;
     success.hidden = false;
-    window.location.href = href;
+    success.focus({ preventScroll: true });
+    success.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (sending) return;
+    errorBox.hidden = true;
+    if (val("_honey") !== "") { showSuccess(); return; } // honeypot: bots see a confirmation, nothing is sent
+    var e = validate();
+    showErrors(e);
+    var keys = Object.keys(e);
+    if (keys.length) { el(keys[0]).focus(); return; }
+
+    var payload = {
+      name: val("name"),
+      company: val("company"),
+      trade: val("trade"),
+      service_area: val("serviceArea"),
+      email: val("email"),
+      details: val("details") || "(none provided)",
+      _subject: "Free Market Audit request: " + val("company") + " (" + val("trade") + ")",
+      _replyto: val("email"),
+      _template: "table",
+      _honey: ""
+    };
+
+    setLoading(true);
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = setTimeout(function () { if (controller) controller.abort(); }, 150000);
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload),
+      signal: controller ? controller.signal : undefined
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (data) {
+        return { ok: res.ok, status: res.status, data: data };
+      });
+    }).then(function (r) {
+      clearTimeout(timer);
+      setLoading(false);
+      var s = r.data && r.data.success;
+      if (r.ok && (s === true || s === "true")) { showSuccess(); }
+      else if (r.data && /activat/i.test(String(r.data.message || ""))) {
+        showError("Our form is being activated and couldn't deliver this request.");
+      } else {
+        showError("Sorry, we couldn't send your request just now.");
+      }
+    }).catch(function () {
+      clearTimeout(timer);
+      setLoading(false);
+      showError("Sorry, we couldn't send your request. Please check your connection.");
+    });
   });
-  document.getElementById("sendAnother").addEventListener("click", function () {
-    form.reset(); showErrors({}); success.hidden = true; form.hidden = false;
+
+  el("sendAnother").addEventListener("click", function () {
+    form.reset(); showErrors({}); errorBox.hidden = true; success.hidden = true; form.hidden = false; el("name").focus();
   });
 })();
 </script>
