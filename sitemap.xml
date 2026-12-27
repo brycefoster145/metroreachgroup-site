@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://metroreachgroup.com/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url>
+<loc>https://metroreachgroup.com/</loc>
+</url>
+<url>
+<loc>https://metroreachgroup.com/blog</loc>
+</url>
+<url>
+<loc>https://metroreachgroup.com/blog/businesses-should-own-their-ad-accounts</loc>
+</url>
+<url>
+<loc>https://metroreachgroup.com/blog/exclusive-inquiries-vs-shared-lead-directories</loc>
+</url>
+<url>
+<loc>https://metroreachgroup.com/blog/async-email-reporting-vs-weekly-status-calls</loc>
+</url>
+<url>
+<loc>https://metroreachgroup.com/blog/prepare-market-and-capacity-before-paid-leads</loc>
+</url>
 </urlset>
