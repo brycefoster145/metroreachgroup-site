@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MetroReach Group — Lead Generation for Roofing, HVAC, Tree &amp; Concrete Contractors</title>
-<meta name="description" content="Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors. Exclusive homeowner inquiries, everything handled by email, and a free market audit.">
+<title>MetroReach Group — Lead Generation for Local Home-Service and Trade Businesses</title>
+<meta name="description" content="Nationwide lead generation for local home-service and trade businesses, including roofing, HVAC, tree service, concrete, plumbing, electrical, landscaping, and more. Exclusive homeowner inquiries, everything handled by email, and a free market audit.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://metroreachgroup.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="MetroReach Group — Lead Generation for Trade Contractors">
-<meta property="og:description" content="Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors. No sales calls. Everything happens by email.">
+<meta property="og:title" content="MetroReach Group — Lead Generation for Local Home-Service and Trade Businesses">
+<meta property="og:description" content="Nationwide lead generation for local home-service and trade businesses, including roofing, HVAC, plumbing, electrical, landscaping, and more. No sales calls. Everything happens by email.">
 <meta property="og:url" content="https://metroreachgroup.com/">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#070e1c">
@@ -72,14 +72,14 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 
 /* Nav */
 .nav { position: sticky; top: 0; z-index: 40; background: rgba(7, 14, 28, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(232,163,61,0.25); color: #fff; }
-.nav-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 72px; }
-.nav-brand { display: inline-flex; align-items: center; gap: 0.7rem; text-decoration: none; color: #fff; }
+.nav-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 72px; flex-wrap: nowrap; }
+.nav-brand { display: inline-flex; align-items: center; gap: 0.7rem; text-decoration: none; color: #fff; flex-shrink: 0; }
 .mark { width: 34px; height: 34px; border-radius: 7px; background: var(--gold); color: var(--navy-950); display: grid; place-items: center; font-family: var(--serif); font-size: 1.05rem; }
-.wordmark { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
-.nav-links { display: none; margin-left: auto; gap: 1.6rem; }
-.nav-links a { color: #d3dced; text-decoration: none; font-size: 0.94rem; font-weight: 500; }
+.wordmark { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap; }
+.nav-links { display: none; margin-left: auto; gap: 1.15rem; }
+.nav-links a { color: #d3dced; text-decoration: none; font-size: 0.94rem; font-weight: 500; white-space: nowrap; }
 .nav-links a:hover { color: #fff; }
-.nav-cta { display: none; min-height: 42px; padding: 0.5rem 1rem; font-size: 0.92rem; }
+.nav-cta { display: none; min-height: 42px; padding: 0.5rem 1rem; font-size: 0.92rem; white-space: nowrap; flex-shrink: 0; }
 .nav-toggle { margin-left: auto; width: 46px; height: 46px; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px; background: transparent; display: grid; place-content: center; gap: 6px; cursor: pointer; }
 .nav-toggle span:not(.sr-only) { display: block; width: 20px; height: 2px; background: #fff; }
 .nav-drawer { display: grid; gap: 0.2rem; padding: 0.5rem 1.25rem 1.25rem; border-top: 1px solid rgba(255,255,255,0.08); }
@@ -95,7 +95,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 }
 .hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, #000, transparent 90%); -webkit-mask-image: linear-gradient(to bottom, #000, transparent 90%); pointer-events: none; }
 .hero-grid { position: relative; display: grid; gap: 2.5rem; padding: 3.5rem 0 3.75rem; }
-.hero h1 { color: #fff; max-width: 15ch; }
+.hero h1 { color: #fff; max-width: 16ch; }
 .hero h1 em { font-style: italic; color: var(--gold); }
 .lede { margin: 1.25rem 0 0; max-width: 35rem; font-size: 1.15rem; color: #c9d4e6; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.9rem; }
@@ -116,7 +116,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 .strip { background: var(--navy-800); border-top: 1px solid rgba(255,255,255,0.06); color: #fff; }
 .strip-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 2rem; padding: 1.1rem 0; }
 .strip-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
-.strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-weight: 600; }
+.strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.55rem 1.35rem; font-weight: 600; }
 .strip li { display: flex; align-items: center; gap: 0.55rem; }
 .strip li::before { content: ""; width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); }
 
@@ -133,6 +133,20 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 .trade-card ul { margin: 0.9rem 0 0; padding: 0; list-style: none; color: var(--slate); }
 .trade-card li { padding: 0.45rem 0; border-top: 1px solid #edf0f6; }
 .trade-card li:first-child { border-top: 0; }
+.trade-card p { margin: 0.7rem 0 0; color: var(--slate); }
+
+/* Services & pricing */
+.section-services { background: #eef2f7; }
+.service-group + .service-group { margin-top: 2.6rem; }
+.service-group-title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.55rem, 2.4vw, 2rem); margin: 0 0 1.15rem; }
+.service-grid { display: grid; gap: 1.1rem; }
+.service-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.45rem 1.4rem 1.4rem; box-shadow: 0 10px 30px rgba(11, 23, 48, 0.06); }
+.service-card h3 { font-size: 1.12rem; }
+.service-price { margin: 0.45rem 0 0; font-family: var(--serif); font-size: 1.85rem; line-height: 1; color: var(--navy-900); flex: 0 0 auto; }
+.service-price span { font-family: var(--sans); font-size: 0.92rem; font-weight: 600; color: var(--slate); }
+.service-card p { margin: 0.75rem 0 0; color: var(--slate); }
+.service-card p:not(.service-price) { flex: 1; }
+.service-card .btn { margin-top: 1.15rem; align-self: flex-start; min-height: 46px; }
 
 .dark { background: linear-gradient(180deg, var(--navy-950), var(--navy-900)); color: #fff; }
 .dark h2, .dark h3 { color: #fff; }
@@ -207,14 +221,12 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 .footer-base { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.88rem; }
 
 @media (min-width: 640px) {
-  .trade-grid, .term-grid { grid-template-columns: repeat(2, 1fr); }
+  .trade-grid, .term-grid, .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card h3 { min-height: 2.6em; }
   .form-grid { grid-template-columns: repeat(2, 1fr); }
   .field-span { grid-column: 1 / -1; }
 }
 @media (min-width: 900px) {
-  .nav-links { display: flex; }
-  .nav-cta { display: inline-flex; }
-  .nav-toggle, .nav-drawer { display: none !important; }
   .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 3.5rem; padding: 6rem 0 6.5rem; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .async-grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 3.5rem; }
@@ -222,12 +234,19 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
   .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
   .trade-grid { grid-template-columns: repeat(4, 1fr); }
   .term-grid { grid-template-columns: repeat(3, 1fr); }
+  .service-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1100px) {
+  .nav-links { display: flex; }
+  .nav-cta { display: inline-flex; }
+  .nav-toggle, .nav-drawer { display: none !important; }
 }
 @media (max-width: 480px) {
   .wrap { width: calc(100% - 2rem); }
   .section { padding: 3.6rem 0; }
   .hero-grid { padding: 2.6rem 0 3rem; }
   .hero-actions .btn { width: 100%; }
+  .service-card .btn { width: 100%; align-self: stretch; }
   .form-body { padding: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -243,6 +262,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
     <nav class="nav-links" aria-label="Primary">
       <a href="#industries">Industries</a>
       <a href="#how-it-works">How It Works</a>
+      <a href="#services">Services</a>
       <a href="#by-email">By Email</a>
       <a href="#pricing">Terms</a>
       <a href="#audit">Free Audit</a>
@@ -255,6 +275,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
   <div class="nav-drawer" id="mobile-nav" hidden>
     <a href="#industries">Industries</a>
     <a href="#how-it-works">How It Works</a>
+    <a href="#services">Services</a>
     <a href="#by-email">By Email</a>
     <a href="#pricing">Terms</a>
     <a class="btn btn-primary" href="#audit">Request Free Audit</a>
@@ -265,8 +286,8 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">Nationwide lead generation for trade contractors</p>
-      <h1>Exclusive homeowner inquiries for <em>roofing, HVAC, tree,</em> and concrete contractors.</h1>
+      <p class="eyebrow">Nationwide lead generation for local home-service and trade businesses</p>
+      <h1>Exclusive homeowner inquiries for <em>local home-service</em> and trade businesses.</h1>
       <p class="lede">MetroReach Group builds search and paid media campaigns, with a dedicated landing page for your trade, that send exclusive job inquiries to your company. Everything with us happens by email, on your schedule.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#audit">Request Your Free Market Audit</a>
@@ -292,7 +313,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 <div class="strip">
   <div class="wrap strip-inner">
     <span class="strip-label">Built for</span>
-    <ul><li>Roofing</li><li>HVAC</li><li>Tree Service</li><li>Concrete &amp; Pavers</li></ul>
+    <ul><li>Roofing</li><li>HVAC</li><li>Tree Service</li><li>Concrete &amp; Pavers</li><li>Plumbing</li><li>Electrical</li><li>Landscaping</li><li>Fencing</li><li>Painting</li><li>Pressure Washing</li><li>Pool Service</li><li>More</li></ul>
   </div>
 </div>
 
@@ -300,14 +321,22 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Who we serve</p>
-      <h2>Four trades. High-ticket jobs won on a quote.</h2>
-      <p class="section-lede">We work with established contractors in these trades, and we build campaigns around the larger jobs that justify a serious acquisition budget.</p>
+      <h2>Local home-service and trade businesses. Jobs won on a quote.</h2>
+      <p class="section-lede">We work with established local home-service and trade businesses, and we build campaigns around the jobs that justify a serious acquisition budget.</p>
     </div>
     <div class="trade-grid">
-      <article class="trade-card"><span class="trade-num">01</span><h3>Roofing</h3><ul><li>Full roof replacements</li><li>Storm and hail restoration</li><li>Metal and tile reroofs</li></ul></article>
-      <article class="trade-card"><span class="trade-num">02</span><h3>HVAC</h3><ul><li>Complete system replacements</li><li>Heat pump installations</li><li>Ducted and ductless upgrades</li></ul></article>
-      <article class="trade-card"><span class="trade-num">03</span><h3>Tree Service</h3><ul><li>Large and hazardous removals</li><li>Crane-assisted removals</li><li>Storm damage clearing</li></ul></article>
-      <article class="trade-card"><span class="trade-num">04</span><h3>Concrete &amp; Pavers</h3><ul><li>Driveway replacement</li><li>Patio and pool-deck pours</li><li>Paver driveway and patio installs</li></ul></article>
+      <article class="trade-card"><span class="trade-num">01</span><h3>Roofing</h3><p>Replacements, repairs, and storm restoration for homeowners ready to hire.</p></article>
+      <article class="trade-card"><span class="trade-num">02</span><h3>HVAC</h3><p>System replacements, heat pumps, and upgrades that need a trusted local crew.</p></article>
+      <article class="trade-card"><span class="trade-num">03</span><h3>Tree Service</h3><p>Removals, trimming, and storm cleanup for residential and commercial properties.</p></article>
+      <article class="trade-card"><span class="trade-num">04</span><h3>Concrete &amp; Pavers</h3><p>Driveways, patios, pool decks, and hardscape installs that start with a quote.</p></article>
+      <article class="trade-card"><span class="trade-num">05</span><h3>Plumbing</h3><p>Repairs, replacements, and installs for homes and small commercial buildings.</p></article>
+      <article class="trade-card"><span class="trade-num">06</span><h3>Electrical</h3><p>Service calls, panel upgrades, and installs for local homeowners and businesses.</p></article>
+      <article class="trade-card"><span class="trade-num">07</span><h3>Landscaping</h3><p>Design, installs, and ongoing care that keep properties looking finished.</p></article>
+      <article class="trade-card"><span class="trade-num">08</span><h3>Fencing</h3><p>New fences, repairs, and replacements for privacy, pets, and property lines.</p></article>
+      <article class="trade-card"><span class="trade-num">09</span><h3>Painting</h3><p>Interior and exterior painting for homes, rentals, and light commercial work.</p></article>
+      <article class="trade-card"><span class="trade-num">10</span><h3>Pressure Washing</h3><p>House, driveway, and commercial washing that restores curb appeal fast.</p></article>
+      <article class="trade-card"><span class="trade-num">11</span><h3>Pool Service</h3><p>Cleaning, repairs, and equipment work that keep pools ready to use.</p></article>
+      <article class="trade-card"><span class="trade-num">12</span><h3>More</h3><p>Other local home-service and trade businesses that win work through quotes and booked jobs.</p></article>
     </div>
   </div>
 </section>
@@ -324,6 +353,94 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
       <li><span>02</span><h3>Campaign &amp; Landing Page Build</h3><p>If the audit makes sense for you, we build the search and paid media campaigns, your trade landing page, and inquiry routing. Terms are confirmed in writing first.</p></li>
       <li><span>03</span><h3>Exclusive Inbound Inquiries</h3><p>Homeowner inquiries come to your company. They are not resold to other contractors in your market.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="section section-services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Services &amp; Pricing</p>
+      <h2>One-time projects and monthly packages, with prices listed up front.</h2>
+      <p class="section-lede">Pick a one-time service to fix a specific gap, or a monthly package if you want ongoing help. Each Get Started button opens secure checkout.</p>
+    </div>
+
+    <div class="service-group">
+      <h3 class="service-group-title">One-Time Services</h3>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Customer Review Booster Kit</h3>
+          <p class="service-price">$250</p>
+          <p>A simple kit that helps you ask happy customers for reviews and make it easy for them to leave one.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/aFa14pfbD4Ic3In9Ai4ow03" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Local Directory &amp; Citation Cleanup</h3>
+          <p class="service-price">$300</p>
+          <p>We clean up your business name, address, and phone number across local directories so listings match.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/dRmaEZe7za2wceTh2K4ow04" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Google Business Profile Tune-Up</h3>
+          <p class="service-price">$350</p>
+          <p>We tidy and complete your Google Business Profile so nearby customers can find you and get in touch.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/8x26oJe7zcaE5QvdQy4ow02" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Social Media Profile Setup &amp; Cleanup</h3>
+          <p class="service-price">$350</p>
+          <p>We set up or clean up your social profiles so they look professional, consistent, and ready for customers.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/bJeeVf4wZ7Uo6Uz6o64ow05" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Contractor Website + Lead Form Build</h3>
+          <p class="service-price">$750</p>
+          <p>A clean contractor website with a lead form so homeowners can request a quote from their phone or computer.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/4gMbJ3aVna2wen1h2K4ow01" target="_blank" rel="noopener">Get Started</a>
+        </article>
+      </div>
+    </div>
+
+    <div class="service-group">
+      <h3 class="service-group-title">Monthly Packages</h3>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Website Care &amp; Updates</h3>
+          <p class="service-price">$150<span>/mo</span></p>
+          <p>Ongoing website updates, small fixes, and content changes so your site stays current without you chasing it.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/fZuaEZ3sV0rWdiXh2K4ow06" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Local SEO Starter</h3>
+          <p class="service-price">$500<span>/mo</span></p>
+          <p>Monthly local SEO work that helps your business show up when nearby customers search for the jobs you do.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/6oU9AV1kNdeI3IncMu4ow07" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Social Media Posting</h3>
+          <p class="service-price">$500<span>/mo</span></p>
+          <p>Regular posts on your social channels so your business stays visible between jobs and quote requests.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/5kQ3cx6F74Icfr5bIq4ow08" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Facebook &amp; Instagram Local Ads</h3>
+          <p class="service-price">$750<span>/mo</span></p>
+          <p>Local Facebook and Instagram ads aimed at homeowners in your service area who may need the work you do.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/9B65kFbZra2wfr5fYG4ow09" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>Full Lead Generation Retainer</h3>
+          <p class="service-price">$1,500<span>/mo</span></p>
+          <p>Ongoing lead generation campaigns built to bring more exclusive job inquiries to your company each month.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/7sY3cxd3v0rW5Qv13M4ow00" target="_blank" rel="noopener">Get Started</a>
+        </article>
+        <article class="service-card">
+          <h3>All-In Growth Partner</h3>
+          <p class="service-price">$2,250<span>/mo</span></p>
+          <p>Combined website, SEO, social, and ads support for local businesses that want one team handling growth.</p>
+          <a class="btn btn-primary" href="https://buy.stripe.com/aFa14p7Jb1w0en15k24ow0a" target="_blank" rel="noopener">Get Started</a>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -402,7 +519,14 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
                 <option>HVAC</option>
                 <option>Tree Service</option>
                 <option>Concrete &amp; Pavers</option>
-                <option>Other</option>
+                <option>Plumbing</option>
+                <option>Electrical</option>
+                <option>Landscaping</option>
+                <option>Fencing</option>
+                <option>Painting</option>
+                <option>Pressure Washing</option>
+                <option>Pool Service</option>
+                <option>More</option>
               </select>
               <p class="field-error" id="trade-error" hidden></p></div>
             <div class="field"><label for="serviceArea">Service area</label><input id="serviceArea" name="serviceArea" placeholder="City, state or ZIP" maxlength="120" required><p class="field-error" id="serviceArea-error" hidden></p></div>
@@ -424,7 +548,7 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
   <div class="wrap footer-grid">
     <div>
       <p class="footer-brand">MetroReach Group LLC</p>
-      <p>Nationwide lead generation for roofing, HVAC, tree service, and concrete contractors.</p>
+      <p>Nationwide lead generation for local home-service and trade businesses, including roofing, HVAC, tree service, concrete, plumbing, electrical, landscaping, and more.</p>
       <p>No sales calls.</p>
     </div>
     <div>
