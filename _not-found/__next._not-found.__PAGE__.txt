@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1cc744z__o8aa.js"
+3:I[93963,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[23318,["$2"],"StickyAudit"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/29e_y63a472yl.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"not-found","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"Page not found"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":["$","$L6",null,{"href":"/","children":"Back to MetroReach Group"}]}]]}]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/29e_y63a472yl.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1cc744z__o8aa.js","async":true}]],["$","html",null,{"lang":"en","className":"dFVSAq_variable mLA5vW_variable","children":[["$","head",null,{"children":[["$","meta",null,{"property":"og:title","content":"MetroReach Group"}],["$","meta",null,{"property":"og:image","content":"/og.jpg"}],["$","meta",null,{"property":"og:image:type","content":"image/jpeg"}],["$","meta",null,{"property":"og:image:width","content":"1200"}],["$","meta",null,{"property":"og:image:height","content":"630"}],["$","meta",null,{"name":"twitter:card","content":"summary_large_image"}]]}],["$","body",null,{"children":["$","div",null,{"className":"site-shell","children":[["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"content","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"not-found","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"Page not found"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":["$","$L6",null,{"href":"/","children":"Back to MetroReach Group"}]}]]}]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"wrap footer-grid","children":[["$","div",null,{"children":[["$","p",null,{"className":"brand-name","children":"MetroReach Group"}],["$","h2",null,{"children":"Nationwide local and B2B lead generation"}],["$","p",null,{"children":"Search and paid media for local service and B2B businesses. The work is email-only. You own the ad accounts."}],["$","p",null,{"children":["$","a",null,{"href":"mailto:bryce@metroreachagency.com","children":"bryce@metroreachagency.com"}]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Pages"}],["$","div",null,{"className":"footer-links","children":[["$","$L6",null,{"href":"/","children":"Home"}],["$","$L6",null,{"href":"/#industries","children":"Industries"}],["$","$L6",null,{"href":"/#planner","children":"Budget planner"}],["$","$L6",null,{"href":"/blog","children":"Business guides"}],["$","$L6",null,{"href":"/#audit","children":"Written audit"}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Terms"}],["$","p",null,{"children":"Month-to-month. Management fee and ad spend billed separately. Exclusive inbound inquiries."}],["$","p",null,{"children":["Port Orange, Florida",". Serving local and B2B businesses nationwide."]}]]}]]}],["$","div",null,{"className":"wrap footer-end","children":["$","p",null,{"className":"legal","children":["© 2026 ","MetroReach Group LLC",". No sales calls. Written audits in 24 hours."]}]}]]}],["$","$L7",null,{}]]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#050608"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MetroReach Group | Local and B2B lead generation"}],["$","meta","1",{"name":"description","content":"Nationwide search and paid media for local service and B2B businesses. Email-only. Written audits in 24 hours. You own the ad accounts."}],["$","meta","2",{"name":"application-name","content":"MetroReach Group"}],["$","link","3",{"rel":"canonical","href":"/"}],["$","link","4",{"rel":"icon","href":"/icon.svg?icon.226f90p8op9ac.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"CWETHgEJbWmPI06PaX64u"}
+10:null
+9:300
+18:true
+9:C
+b:"$undefined"
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"
