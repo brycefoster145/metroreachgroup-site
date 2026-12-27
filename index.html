@@ -142,9 +142,10 @@ h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.
 .service-grid { display: grid; gap: 1.1rem; }
 .service-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.45rem 1.4rem 1.4rem; box-shadow: 0 10px 30px rgba(11, 23, 48, 0.06); }
 .service-card h3 { font-size: 1.12rem; }
-.service-price { margin: 0.45rem 0 0; font-family: var(--serif); font-size: 1.85rem; line-height: 1; color: var(--navy-900); }
+.service-price { margin: 0.45rem 0 0; font-family: var(--serif); font-size: 1.85rem; line-height: 1; color: var(--navy-900); flex: 0 0 auto; }
 .service-price span { font-family: var(--sans); font-size: 0.92rem; font-weight: 600; color: var(--slate); }
-.service-card p { margin: 0.75rem 0 0; color: var(--slate); flex: 1; }
+.service-card p { margin: 0.75rem 0 0; color: var(--slate); }
+.service-card p:not(.service-price) { flex: 1; }
 .service-card .btn { margin-top: 1.15rem; align-self: flex-start; min-height: 46px; }
 
 .dark { background: linear-gradient(180deg, var(--navy-950), var(--navy-900)); color: #fff; }
